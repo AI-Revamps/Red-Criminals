@@ -1,0 +1,33 @@
+body			{ background: #AA3C3C; color: #000000; font-family: "verdana"; font-size: 8pt; cursor: default; }
+p			{ color: #000000; font-family: "verdana"; font-size: 8pt; cursor: default; }
+a:link			{ color: #FFFFFF; font-family: "verdana"; font-size: 8pt; text-decoration: none; }
+a:visited		{ color: #FFFFFF; font-family: "verdana"; font-size: 8pt; text-decoration: none; }
+a:active		{ color: #FFFFFF; font-family: "verdana"; font-size: 8pt; text-decoration: none; }
+a:hover			{ color: #FFFFFF; font-family: "verdana"; font-size: 8pt; text-decoration: none; }
+
+textarea		{ border: 1px solid #000000; background: #9B2D2D; font-size: 8pt; }
+input			{ border: 1px solid #000000; background: #9B2D2D; font-size: 8pt; color: #000000; }
+input.normalRadio	{ border: none; background: none; }
+select			{ border: 1px solid #000000; background: #AA3C3C; font-size: 8pt; color: #000000; }
+
+table			{ color: #000000; font-family: "verdana"; font-size: 8pt; }
+table.main		{ background: #AA3C3C; color: #000000; font-family: "verdana"; font-size: 8pt; }
+td.subTitle		{ border: 2px solid #000000; background: #9B2D2D; color: #000000; font-family: "verdana"; font-size: 8pt; text-align: center; letter-spacing: 5px; }
+td.mainTxt		{ border: 2px solid #000000; background: #8C1E1E; font-family: "verdana"; font-size: 8pt; padding-left: 5px; }
+
+table.menu		{ border: 3px solid #000000; #000000; font-family: "verdana"; font-size: 8pt; }
+td.menuTitle		{ background: #9B2D2D; color: #000000; font-family: "verdana"; font-size: 8pt; letter-spacing: 5px; }
+td.menuLink		{ background: #8C1E1E; color: #000000; font-family: "verdana"; font-size: 8pt; }
+a.menu:link		{ color: #000000; font-family: "verdana"; font-size: 8pt; text-decoration: none; cursor: default; width: 120; }
+a.menu:visited		{ color: #000000; font-family: "verdana"; font-size: 8pt; text-decoration: none; cursor: default; width: 120; }
+a.menu:active		{ color: #000000; font-family: "verdana"; font-size: 8pt; text-decoration: none; cursor: default; width: 120; }
+a.menu:hover		{ color: #E15D5D; font-family: "verdana"; font-size: 8pt; text-decoration: none; cursor: default; width: 120; }
+
+body			{ scrollbar-base-color: #8C1E1E;
+			  scrollbar-3dlight-color: #8C1E1E; 
+			  scrollbar-arrow-color: #000000;
+			  scrollbar-darkshadow-color: #8C1E1E;
+			  scrollbar-face-color: #AA3C3C;
+			  scrollbar-highlight-color: #AA3C3C;
+			  scrollbar-shadow-color: #8C1E1E;
+			  scrollbar-track-color: #8C1E1E; }
