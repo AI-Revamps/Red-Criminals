@@ -3,6 +3,16 @@
 Everything needed to modernize the *Criminals* PHP browser game **without
 changing its look or gameplay**, and to drive the work through GitHub.
 
+## Local development
+
+```bash
+cp .env.example .env        # vul DB_PASS en DB_ROOT_PASS in
+docker compose up           # start PHP 8.3 + MySQL 8 op http://localhost:8080
+```
+
+MySQL wordt automatisch geïnitialiseerd met `MySQL.txt`. De app draait op
+`http://localhost:8080`.
+
 ## What's in here
 ```
 MODERNIZATION_PLAN.md   The plan (principles, findings, target stack, phases, risks)
