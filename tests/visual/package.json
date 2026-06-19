@@ -1,0 +1,11 @@
+{
+  "name": "criminals-visual-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "capture": "node capture.js"
+  },
+  "dependencies": {
+    "playwright": "^1.61.0"
+  }
+}
